@@ -1,36 +1,15 @@
-Introduction:
+# Hi, I’m Tim 👋
 
-# Tim — CS + Physics @ MUN (Grad Apr 2026)
+I’m a Computer Science and Physics graduate from Memorial University, based in St. John’s, Newfoundland. I build Python and SQL tools for working with data, and I’m especially interested in how software can make research and analysis easier to reproduce.
 
-Building: Data/ML + Cloud-ready projects. Interested in entry-level roles in Data, Analytics, Cloud, or SWE.
+## Selected work
 
-<!--
-## Featured Projects
-- **Project 1**
-- **Project 2**
-- **Project 3**
-- **Project 4**
--->
+- **Scientific computing:** Generated 1.1M+ observations from numerical simulations and trained an XGBoost model to predict which solver steps would be rejected.
+- **MUN Quant Society:** Built a [React stock screener](https://github.com/MUNQuantSociety/Backtest_Visualiser_FE/pull/27) and its [FastAPI quotes endpoint](https://github.com/MUNQuantSociety/mqs-backtest-visualizer/pull/27). I also worked on [Python/PostgreSQL integration](https://github.com/MUNQuantSociety/MQSMaster/commit/e49a49da511a9926c4ff8ec22d25b2dfdc72cd8e) and [tests for saved stock selections](https://github.com/MUNQuantSociety/mqs-backtest-visualizer/commit/5b76909f8899a24e39f0d3eed919d3892572ba50).
+- **Computational chemistry:** Automated molecular simulation runs with Bash and Slurm, then used Python to analyze the results.
 
-## Skills
-Programming Languages: Python, Java, JavaScript, HTML, CSS, SQL, Node.js, React.js  | Data & ML: pandas, NumPy, scikit-learn, PyPortfolioOpt, vectorbt/Backtrader, yfinance, Stooq, Matplotlib, Plotly, basic NLP (sentiment analysis) | Tools & Platforms: Git, GitHub, Jupyter Notebook, SQL databases, Linux, Windows, MacOS, Microsoft Office
+**Tools I work with:** Python, SQL, PostgreSQL, pandas, NumPy, scikit-learn, XGBoost, FastAPI, pytest, React, and TypeScript.
 
-## Contact
-LinkedIn: http://www.linkedin.com/in/tahmid-zalal-5ba312239
-Email: tahmidmahin89@gmail.com
+I’m looking for early-career roles in data, applied ML, and Python software development.
 
-
-<!--
-**xtimmy888/xtimmy888** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://tahmid-zalal-tim.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/tahmid-zalal-5ba312239/)
